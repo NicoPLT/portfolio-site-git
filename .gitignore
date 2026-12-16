@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.netlify/
+next-env.d.ts
+*.log
+.DS_Store
+Thumbs.db
+review/
+*.tsbuildinfo
+reference.mp4
+.env*
+!.env.example

@@ -1,0 +1,151 @@
+.page {
+  width: 87.5%;
+  margin: auto;
+  padding: 12cqw 0 6cqw;
+  font-size: 1.28cqw;
+}
+.page .grid {
+  gap: 1.25cqw;
+}
+@media (min-width: 768px) {
+  .page .demo .pill {
+    font-size: 2.24cqw;
+    box-shadow: 0 0.45cqw black;
+  }
+  .page .demo footer {
+    padding: 3cqw 2.8cqw 1.8cqw;
+    font-size: 2.55cqw;
+  }
+  .page .demo h3 {
+    font-size: 3.26cqw;
+  }
+  .page .demo p {
+    font-size: 2.55cqw;
+  }
+}
+.page footer small {
+  font-family: var(--mono);
+  color: #777;
+}
+.tile {
+  border-radius: 1.85cqw;
+  background: var(--card);
+  padding: 1.9cqw;
+  container-type: inline-size;
+}
+.tile h3 {
+  font-size: 1.38cqw;
+  letter-spacing: -0.04em;
+  margin: 0.9em 0 0.45em;
+}
+.tile p {
+  color: #595957;
+  line-height: 1.5;
+  font-size: 1.08cqw;
+}
+.page .pill,
+.page .tag {
+  font-size: 0.98cqw;
+  box-shadow: 0 0.2cqw #101010;
+  line-height: 1.25;
+  border-width: max(1px, 0.12cqw);
+  padding: 0.5em 1em;
+  rotate: -3deg;
+}
+.demo.tile {
+  padding: 0.52cqw;
+}
+.canvas {
+  background: #fafafa;
+  aspect-ratio: 1.48;
+  border-radius: 1.45cqw;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  font-size: 2.25cqw;
+  box-shadow: 0 1px 3px #0001;
+}
+.canvas > .pill {
+  position: absolute;
+  top: 4%;
+  left: 2.8%;
+  z-index: 2;
+  rotate: -3deg;
+}
+.demo:nth-child(even) .pill {
+  rotate: 4deg;
+}
+.demo footer {
+  padding: 1.3cqw 1.15cqw 0.8cqw;
+}
+.demo footer h3 {
+  margin-top: 0;
+}
+.demo footer p {
+  width: 74%;
+}
+.demo:not(.running) *,
+.hero:not(.running) * {
+  animation-play-state: paused !important;
+}
+@media (max-width: 767px) {
+  .page {
+    width: 90%;
+    padding-top: 20cqw;
+  }
+  .page .grid {
+    gap: 3cqw;
+  }
+  .tile {
+    padding: 4cqw;
+    border-radius: 4cqw;
+  }
+  .tile h3 {
+    font-size: 4cqw;
+  }
+  .tile p {
+    font-size: 3.3cqw;
+  }
+  .page .pill {
+    font-size: 2.6cqw;
+  }
+  .demo.tile {
+    padding: 1cqw;
+  }
+  .demo footer {
+    padding: 4cqw;
+    font-size: 3.5cqw;
+  }
+  .demo footer p {
+    width: 100%;
+  }
+  .canvas {
+    border-radius: 3.5cqw;
+  }
+}
+#work {
+  padding-top: 1.5cqw;
+  margin-bottom: 4cqw;
+}
+#work .canvas {
+  aspect-ratio: 4 / 3;
+}
+#work img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+#work .project:is(:hover, :focus-visible) img {
+  transform: scale(1.045);
+}
+#work .project:is(:hover, :focus-visible) h3 {
+  color: var(--blue);
+}
+#work .project footer small {
+  font-size: clamp(12px, 3cqw, 18px);
+}
+#work .project footer p {
+  width: 90%;
+}

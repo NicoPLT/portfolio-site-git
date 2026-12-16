@@ -1,0 +1,71 @@
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #16171b;
+  --card: #26282f;
+  --gray: #a7a9b2;
+  --tint: #1d2339;
+  --accent: #9cafff;
+  --quote-ink: #fafafa;
+  --quote-muted: #858794;
+}
+
+[data-theme="dark"] {
+  body {
+    background: radial-gradient(#ffffff25 1px, transparent 1.5px) 15px 15px / 30px 30px #0c0d10;
+    color: #f7f7f5;
+  }
+  main {
+    scrollbar-color: #ffffff55 transparent;
+    box-shadow: 0 32px 60px -22px #000b, 0 0 0 1px #ffffff20;
+  }
+  .pill {
+    color: #fafafa;
+    background: var(--card);
+    border-color: #f7f7f5;
+    box-shadow: 0 .24cqw #f7f7f5;
+  }
+  .brand img { filter: none; }
+  .intro p, .personal p, #about dt, .end small, form small, .project footer small {
+    color: #c3c5ce;
+  }
+  .hero .ink, nav a:hover, .resume b, .fallback a, .project footer span,
+  #work .project:is(:hover, :focus-visible) h3, .service-card:first-child span {
+    color: var(--accent);
+  }
+  .ink img { filter: brightness(1.7) saturate(.5); }
+  .hat, .signature img { filter: drop-shadow(0 0 5px #ffffff55); }
+  .cursor { border-color: #a2adff; }
+  .hello[data-copied="true"] { color: #111; background: var(--lime); }
+  .greeting-note { background: white; color: #111; }
+  #skills, #service, .end { background: var(--tint); }
+  .service-card:nth-child(3) span { color: var(--lime); }
+  .service-card:nth-child(4) span { color: #fafafa; }
+  .resume article, .copyright { border-color: #ffffff30; }
+  #skills .skill-tabs button { background: var(--tint); color: #cad0e2; }
+  #skills .skill-tabs button:is([aria-pressed="true"], :hover) {
+    background: white;
+    color: #111;
+    border-color: #111;
+  }
+  .skill-window { background: var(--card); box-shadow: 0 2cqw 5cqw #0004; }
+  .skill-toolbar { color: #e2e4f0; border-color: #ffffff20; }
+  .skill-preview {
+    color: #111;
+    background: radial-gradient(#ffffff21 1px, transparent 1.1px) 0 0 / 16px 16px, #191b23;
+  }
+  .skill-options { background: #111218; }
+  .skill-options [aria-pressed="true"] { background: #f8f8fa; color: #111; }
+  .personal .action, .filters .pill[aria-pressed="true"] { background: var(--blue); }
+  #contact input, #contact textarea { background: var(--card); border-color: #ffffff36; }
+  .posts { scrollbar-color: var(--accent) var(--card); }
+  .posts iframe { background: var(--card); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  body, main, #skills, #service, .end, .skill-window, .service-card, .project {
+    transition: background-color .28s, color .25s, box-shadow .28s;
+  }
+  .brand img { transition: rotate .35s cubic-bezier(.2, 1.6, .5, 1); }
+  .brand[aria-pressed="true"] img { rotate: 9deg; }
+}
