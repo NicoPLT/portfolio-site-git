@@ -66,7 +66,7 @@
   position: relative;
   font-size: 1.72cqw;
   gap: 0.45em;
-  padding: 0.43em 0.88em;
+  padding: 0.43em 0.62em;
   border: max(1px, 0.16cqw) solid transparent;
   background: #e7ecfc;
   box-shadow: none;
@@ -346,6 +346,7 @@
 .cms-demo,
 .results-demo article,
 .results-demo > div,
+.email-demo,
 .social-demo article,
 .social-demo > div > div {
   background: white;
@@ -418,6 +419,36 @@
   background: #d9f9e3;
   color: #18713a;
 }
+.email-demo {
+  display: grid;
+  width: 76%;
+  gap: 0.75em;
+  padding: 1.3em;
+  line-height: 1.35;
+}
+.email-demo small {
+  font-family: var(--mono);
+  color: #535970;
+}
+.email-demo > div {
+  background: var(--kit);
+  color: white;
+  padding: 1em;
+  border-radius: 0.6em;
+}
+.email-demo strong {
+  display: block;
+  color: var(--trim);
+  font: 760 2em/1.2 var(--display);
+}
+.email-demo span {
+  justify-self: start;
+  background: var(--kit);
+  color: white;
+  padding: 0.6em 1em;
+  border-radius: 2em;
+  font-weight: 650;
+}
 .results-demo {
   width: 83%;
 }
@@ -482,8 +513,8 @@
   }
   #skills .skill-tabs button {
     flex-direction: column;
-    font-size: 3.1cqw;
-    padding: 0.55em 0.69em;
+    font-size: 2.9cqw;
+    padding: 0.55em 0.32em;
     border-radius: 1.1em;
     gap: 0.28em;
   }
@@ -517,6 +548,10 @@
   }
   .skill-preview .viewport-demo {
     width: 58%;
+  }
+  .skill-preview .email-demo {
+    width: 82%;
+    font-size: 2.8cqw;
   }
   .skill-preview .results-demo {
     width: 83%;

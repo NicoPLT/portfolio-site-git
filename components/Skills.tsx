@@ -31,6 +31,13 @@ const phases = [
     actions: ["SEO", "GEO", "ADV"],
   },
   {
+    name: "Marketing",
+    title: "Fill the stands.",
+    tools: ["Email marketing"],
+    text: "I email subscribers when tickets go on sale, then send a matchday reminder to fans who haven’t booked yet.",
+    actions: ["Ticket launch", "Reminder"],
+  },
+  {
     name: "Social",
     title: "Keep fans in the loop.",
     tools: ["Social media strategy"],
@@ -162,6 +169,23 @@ function Preview({ step, choice }: { step: number; choice: number }) {
           </article>
         </div>
       );
+    case 4:
+      return (
+        <article className="email-demo" aria-live="polite">
+          <small>✉　Monza FC · {choice ? "12 Oct" : "6 Oct"}</small>
+          <b>{choice ? "Tonight at 18:00 — Monza vs Milan" : "Monza vs Milan tickets are on sale!"}</b>
+          <div>
+            <strong>Monza vs Milan</strong>
+            12 October · 18:00
+          </div>
+          <p>
+            {choice
+              ? "Still looking for a seat? Join us for kick-off tonight."
+              : "Milan are coming to Monza. Bring a friend and cheer us on at home."}
+          </p>
+          <span>{choice ? "See available seats" : "Get tickets"} ↗</span>
+        </article>
+      );
     default:
       return (
         <div className="social-demo">
@@ -259,7 +283,7 @@ export default function Skills() {
               <i />
               <i />
               <span>Matchday · Hypothetical project</span>
-              <b>0{step + 1} / 05</b>
+              <b>0{step + 1} / 0{phases.length}</b>
             </div>
             <Workspace key={step} step={step} />
           </div>

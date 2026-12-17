@@ -124,6 +124,8 @@ export function Profile() {
   );
 }
 const posts = [
+  "share:7537183881905516545",
+  "ugcPost:7513238632409931776",
   "activity:7481029441109024769",
   "share:7473279421429399552",
   "ugcPost:7470757836982198272",
