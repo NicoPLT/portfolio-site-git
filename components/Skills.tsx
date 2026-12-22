@@ -6,42 +6,42 @@ const phases = [
     name: "Design",
     title: "Give the match a look.",
     tools: ["Graphic design", "Web design"],
-    text: "I choose the colours and type, then lay out the page so fans can spot the kick-off time and find tickets at a glance.",
+    text: "I set the visual direction with colours, type and layouts that tie the match poster to the ticket page.",
     actions: ["Home kit", "Away kit"],
   },
   {
     name: "Build",
     title: "Make it fit every screen.",
     tools: ["HTML + CSS"],
-    text: "I structure the match details in HTML and use CSS Grid to move the ticket button below the artwork on small screens.",
+    text: "I turn the design into a responsive page so fans can find the fixture and book tickets on any screen.",
     actions: ["Desktop", "Mobile"],
   },
   {
     name: "Publish",
     title: "Get the next fixture online.",
     tools: ["WordPress", "Elementor"],
-    text: "I build a reusable match page in Elementor. The club can change the opponent and date in WordPress without touching the layout.",
+    text: "I check the match details, links and layout before launch and prepare the page for the next fixture.",
     actions: ["This match", "Next match"],
   },
   {
     name: "Search",
     title: "Help fans find tickets.",
     tools: ["SEO", "GEO", "ADV"],
-    text: "I write search titles, give AI search engines clear answers about the fixture and target ads to local fans looking for tickets.",
+    text: "I use SEO to help fans find tickets and make match details easy to understand in AI search results.",
     actions: ["SEO", "GEO", "ADV"],
   },
   {
     name: "Marketing",
     title: "Fill the stands.",
     tools: ["Email marketing"],
-    text: "I email subscribers when tickets go on sale, then send a matchday reminder to fans who haven’t booked yet.",
+    text: "I coordinate the ticket launch and reminder emails with the match page so fans know when and where to book.",
     actions: ["Ticket launch", "Reminder"],
   },
   {
     name: "Social",
     title: "Keep fans in the loop.",
     tools: ["Social media strategy"],
-    text: "I plan the announcement, a matchday reminder and a final score post. Each one gives fans a different reason to follow the club.",
+    text: "I adapt the match visuals for social media, from the first announcement to kick-off and the final score.",
     actions: ["Launch", "Kick-off", "Result"],
   },
 ];
@@ -259,9 +259,9 @@ export default function Skills() {
         <div className="skill-stage">
           <div className="skill-heading">
             <h2 className="skills-title" id="skills-heading">
-              My <em>Skills</em>
+              How I <em>Work</em>
             </h2>
-            <p>Here’s how I’d promote a <strong>fictional football match</strong>, from the first sketch to the final score.</p>
+            <p>Here’s how design, development and marketing bring a <strong>fictional football match</strong> to life.</p>
           </div>
           <div className="skill-tabs" role="group" aria-label="Project stages">
             {phases.map(({ name }, i) => (

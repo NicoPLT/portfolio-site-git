@@ -7,8 +7,8 @@ import "./personal.css";
 import "./skills.css";
 import "./theme.css";
 export const metadata = {
-  title: "Nicolò Poletto — Portfolio",
-  description: "Omnichannel Communication Specialist & Web Designer based in Monza, Italy.",
+  title: "Nicolò Poletto | Digital Communication & Web Design",
+  description: "Explore the portfolio of Nicolò Poletto, a digital communication specialist and web designer based in Monza, Italy. Discover projects in web design, digital marketing, graphic design and SEO.",
 };
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (

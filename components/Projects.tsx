@@ -5,10 +5,10 @@ const projects = [
   {
     image: "bap-beahnce1",
     tag: "Web design",
-    title: "Bap Solutions",
+    title: "BAP Solutions",
     href: "https://www.bapsolutions.it/",
-    description: "Web Agency",
-    action: "view site",
+    description: "A creative agency’s identity and digital services in one website.",
+    action: "Explore website",
     category: "Web development",
   },
   {
@@ -16,8 +16,8 @@ const projects = [
     tag: "Web design",
     title: "Era-ki",
     href: "https://era-ki.com/",
-    description: "Business Group",
-    action: "view site",
+    description: "A site introducing the group, its businesses and what they do.",
+    action: "Explore website",
     category: "Web development",
   },
   {
@@ -25,8 +25,8 @@ const projects = [
     tag: "Web app",
     title: "Markdown Tool",
     href: "https://huggingface.co/spaces/NicoP9/markdown-app",
-    description: "Markdown Converter",
-    action: "view site",
+    description: "A lightweight app for converting text to Markdown.",
+    action: "Explore the app",
     category: "Web development",
   },
   {
@@ -34,17 +34,17 @@ const projects = [
     tag: "Web design",
     title: "Nuova Car Sistem Service",
     href: "https://ncss.netlify.app/",
-    description: "Car System Service",
-    action: "view site",
+    description: "A guide to an automotive workshop’s services.",
+    action: "Explore website",
     category: "Web development",
   },
   {
     image: "301f-bs",
     tag: "Web design",
-    title: "Brevetti Stendalto",
+    title: "Brevetti Stendalto — 301F",
     href: "https://301f-brevetti-stendalto.netlify.app/",
-    description: "Cable chain production",
-    action: "view site",
+    description: "A product site explaining the 301F cable carrier range.",
+    action: "Explore website",
     category: "Web development",
   },
   {
@@ -52,26 +52,26 @@ const projects = [
     tag: "Webflow",
     title: "Simco Consulting History",
     href: "https://history-of-simco-consulting.webflow.io/",
-    description: "Logistics Consulting",
-    action: "view site",
+    description: "An interactive timeline of a logistics consultancy’s history.",
+    action: "View project",
     category: "Web development",
   },
   {
     image: "dare-clan",
     tag: "SEO",
-    title: "SEO Strategy Dare Clan",
+    title: "Dare Clan — SEO Strategy",
     href: "https://www.bapsolutions.it/dare-clan",
-    description: "Engagement Platform",
-    action: "read the case study",
+    description: "An organic search strategy for an engagement platform.",
+    action: "Read case study",
     category: "SEO",
   },
   {
     image: "xpg-checker",
     tag: "Web app",
-    title: "XPG Checker TOP 5 League",
+    title: "XPG Checker",
     href: "https://xpg-xpa.koyeb.app/",
-    description: "XPG Checker",
-    action: "XPG Checker",
+    description: "Compare XPG data across the top five football leagues.",
+    action: "Explore the app",
     category: "Web development",
   },
   {
@@ -79,17 +79,17 @@ const projects = [
     tag: "Digital menu",
     title: "Mirage Lounge Bar",
     href: "https://www.bapsolutions.it/mirage-lounge-bar",
-    description: "Cocktail bar",
-    action: "view digital menù",
+    description: "A digital menu for browsing the bar’s cocktails.",
+    action: "View digital menu",
     category: "Web development",
   },
   {
     image: "rollup-banner-portfolio",
     tag: "Print",
-    title: "Roll up for event",
+    title: "Event Roll-up",
     href: "/assets/work/roll-up.jpg",
-    description: "Logistics blog",
-    action: "download roll up",
+    description: "A printed roll-up banner for an industry event.",
+    action: "Download artwork",
     category: "Graphic design",
   },
   {
@@ -97,26 +97,26 @@ const projects = [
     tag: "Web design",
     title: "Veste Piada",
     href: "https://vestepiada.it/",
-    description: "Burger & Piadina shop",
-    action: "view site",
+    description: "A website showcasing the menu and visual identity of a piadina shop.",
+    action: "Explore website",
     category: "Web development",
   },
   {
     image: "isc-10years",
     tag: "Branding",
-    title: "ISC Logo special edition",
+    title: "ISC — 10 Years Logo Special Edition",
     href: "https://www.behance.net/gallery/176207141/ISC-celebrate-10-Years-logo-special-edition",
-    description: "Supply chain & Automation blog",
-    action: "view project",
+    description: "A commemorative take on the ISC logo for its tenth anniversary.",
+    action: "View design",
     category: "Graphic design",
   },
   {
     image: "logistics-group",
     tag: "Print",
-    title: "Banner for events",
+    title: "Logistics Groups — Event Banners",
     href: "https://www.behance.net/gallery/167397519/Logistic-groups-banner-for-events",
-    description: "Logistic groups events",
-    action: "view project",
+    description: "Print graphics for logistics industry events.",
+    action: "View design",
     category: "Graphic design",
   },
   {
@@ -124,17 +124,17 @@ const projects = [
     tag: "Graphic design",
     title: "MLC Consulting",
     href: "https://www.behance.net/gallery/167397101/Digital-Marketing-B2b-agency-promotion",
-    description: "Digital Marketing B2B Agency",
-    action: "view project",
+    description: "Promotional graphics for a B2B marketing agency.",
+    action: "View project",
     category: "Graphic design",
   },
   {
     image: "mlc-seochecklist",
     tag: "SEO · PDF",
-    title: "SEO Checklist MLC",
+    title: "SEO Checklist",
     href: "/assets/work/seo-checklist.pdf",
-    description: "Digital Marketing B2B Agency",
-    action: "read the pdf",
+    description: "A practical guide to checking a website’s SEO.",
+    action: "Read the PDF",
     category: "SEO",
   },
 ];
@@ -146,7 +146,7 @@ export default function Projects() {
   return (
     <section className="page personal" id="work">
       <h2>
-        See my <em>work</em>
+        Selected <em>Work</em>
       </h2>
       <div className="filters" role="group" aria-label="Portfolio">
         {filters.map((name) => (
@@ -161,13 +161,13 @@ export default function Projects() {
         ))}
       </div>
       <p className="fallback">
-        If you don't see this section correctly,{" "}
+        A selection of digital, creative and communication projects.{" "}
         <a
           href="https://nicolopoletto.netlify.app/"
           target="_blank"
           rel="noopener"
         >
-          click here.
+          Open portfolio separately.
         </a>
       </p>
       <div className="grid md:grid-cols-2">

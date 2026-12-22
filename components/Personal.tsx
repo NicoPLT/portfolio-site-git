@@ -3,46 +3,53 @@ import { useRef } from "react";
 import Skills from "./Skills";
 const education = [
   [
-    "2021–2023",
+    "2021 – 2023",
     "ITS Omnichannel Communication Specialist",
     "Fondazione ITS Angelo Rizzoli",
-    "Omnichannel Communication Specialist - Associate. Degree - ITS Angelo Rizzoli",
+    "Higher technical education focused on omnichannel communication, digital marketing and integrated communication strategies.",
   ],
   [
-    "2016–2021",
-    "Istituto Tecnico Informatica",
+    "2016 – 2021",
+    "Technical Institute — IT & Telecommunications",
     "Salesiani Sesto San Giovanni",
-    'High school diploma - I.T. and Telecommunications Secondary school "E.Breda", Salesiani Sesto San Giovanni.',
+    "High school diploma in Information Technology and Telecommunications.",
   ],
 ];
 const experience = [
   [
-    "2025–Current",
-    "Technical Consultant Web Designer",
+    "2025 – Present",
+    "Digital Marketing & Web Design",
     "Brevetti Stendalto",
-    "Digital marketing consultant and web designer at Brevetti Stendalto, working on the company's web presence and digital tools.",
+    "Working across digital marketing and web design, I contribute to the company's digital presence through website development, content strategy, SEO and digital communication projects.",
   ],
   [
-    "2023–2025",
+    "2023 – 2025",
     "Omnichannel Communication Specialist",
     "MLC Consulting",
-    "Omnichannel communication specialist at MLC Consulting, a company that deals with marketing, digital publishing, events and training for companies in the supply chain world.",
+    "I worked on digital communication and marketing projects for companies in the supply chain industry, contributing to content creation, visual communication, digital publishing and event-related activities.",
   ],
 ];
 const services = [
   [
-    "Graphic Design",
-    "I take care of all the coordinated graphics and digital brand identity part.",
+    "Visual Communication",
+    "I give brands a consistent look across screens and printed materials.",
+    "Brand Identity · Graphic Design · Digital & Print",
   ],
   [
-    "Web Development",
-    "I develop websites by designing the aesthetics and all its functionality from scratch.",
+    "Web Design & Development",
+    "I design and build websites and apps that make it clear where to go and what to do next.",
+    "Web Design · Web Development · UX/UI · Landing Pages",
   ],
   [
-    "Social Media Strategy",
-    "I am responsible for managing and creating content for your social media presence.",
+    "Digital Marketing",
+    "I plan campaigns around the people a brand wants to reach and the channels they use.",
+    "Digital Strategy · Social Media · Content Marketing · ADV",
   ],
-  ["SEO/GEO/ADV", "Improve your online ranking through SEO/GEO techniques."],
+  [
+    "Search & Visibility",
+    "I structure content so people can find a brand through search engines and AI answers.",
+    "SEO · GEO · Search Visibility · Analytics",
+  ],
 ];
 function Resume({ title, entries }: { title: string; entries: string[][] }) {
   return (
@@ -68,21 +75,19 @@ export function Profile() {
             <span className="pill">About</span>
             <h2>Nicolò Poletto</h2>
             <h3>
-              <em>Omnichannel Communication Specialist &amp; Web Designer</em>
+              <em>Digital Communication &amp; Web Design</em>
             </h3>
           </div>
           <div>
             <p>
-              Welcome to the website of Nicolò Poletto, an expert in omnichannel
-              communication and web design. With my extensive experience in the
-              field, I can help your company achieve its communication and
-              business goals. Browse my portfolio and contact me today.
+              I’m a digital communication specialist based in Italy. My work brings together design, technology and marketing.
+            </p>
+            <p>
+              I like to follow an idea from the first sketch to the finished website or campaign. Along the way, I think about how people will find it, what they’ll see first and what they’ll want to do next.
             </p>
             <dl>
               {[
-                ["From", "Monza, IT"],
-                ["Lives In", "Monza, IT"],
-                ["Age", "23"],
+                ["Based in", "Monza, Italy"],
               ].map(([label, v]) => (
                 <div key={label}>
                   <dt>{label}</dt>
@@ -106,16 +111,16 @@ export function Profile() {
         </div>
       </section>
       <section className="page personal" id="service">
-        <span className="pill">Service</span>
+        <span className="pill">Services</span>
         <h2>
-          What can <em>I do?</em>
+          What <em>I Do</em>
         </h2>
         <div className="services">
-          {services.map(([title, text], i) => (
+          {services.map(([title, text, specialties], i) => (
             <article className="service-card" key={title}>
               <span aria-hidden>{["Aa", "</>", "@", "↗"][i]}</span>
               <h3>{title}</h3>
-              <p>{text}</p>
+              <p>{text}<br />{specialties}</p>
             </article>
           ))}
         </div>
@@ -152,8 +157,9 @@ export function Blog() {
         <button className="pill" aria-label="Next post" onClick={()=>slide(1)}>→</button>
       </div>
       <h2>
-        Posts <em>and articles</em>
+        Thoughts <em>&amp; Insights</em>
       </h2>
+      <p>Ideas, projects and perspectives on digital communication, technology and creativity.</p>
       <div className="posts" ref={rail} data-lenis-prevent-touch tabIndex={0}>
         {posts.map((post, i) => (
           <iframe
@@ -229,52 +235,53 @@ export function Contact() {
     <>
       <section id="contact" className="personal page duo">
         <h2>
-          Get in <em>touch</em>
+          Have a project <em>in mind?</em>
         </h2>
         <form onSubmit={compose}>
+          <p>Tell me what you’re working on and what you’d like to achieve. Let’s explore how I can help.</p>
           <input
             required
             name="name"
             autoComplete="name"
-            aria-label="Your Name"
-            placeholder="Your Name"
+            aria-label="Your name"
+            placeholder="Your name"
           />
           <input
             required
             name="email"
             autoComplete="email"
             type="email"
-            aria-label="Email Address"
-            placeholder="Email Address"
+            aria-label="Your email"
+            placeholder="Your email"
           />
           <input
             required
             name="subject"
-            aria-label="Subject"
-            placeholder="Subject"
+            aria-label="What's your project about?"
+            placeholder="What's your project about?"
           />
           <textarea
             required
             rows={5}
             name="message"
-            aria-label="Enter message here.."
-            placeholder="Enter message here.."
+            aria-label="Tell me a little about your project..."
+            placeholder="Tell me a little about your project..."
           />
-          <button className="pill action">Send Message ↗</button>
+          <button className="pill action">Let’s talk ↗</button>
           <small>Opens your email app to review and send.</small>
         </form>
       </section>
       <footer className="end">
         <div className="footer-grid">
           <div>
-            <h3>Where to find me</h3>Milano, IT
+            <h3>Based in</h3>Monza, Italy
           </div>
           <div>
-            <h3>Follow me</h3>
+            <h3>Find me online</h3>
             {[
               ["Instagram", "https://instagram.com/nicopoletto"],
               [
-                "Linkedin",
+                "LinkedIn",
                 "https://www.linkedin.com/in/nicolopoletto-digital-media-specialist-web-designer-omnichannel-communication-marketing/",
               ],
               ["Behance", "https://www.behance.net/nicolopoletto"],
@@ -291,7 +298,7 @@ export function Contact() {
             ))}
           </div>
           <div>
-            <h3>Contact me</h3>
+            <h3>Contact</h3>
             <a href={"mailto:" + email}>{email}</a>
             <br />
             <a href="tel:+393495120402">+39 349 512 0402</a>
@@ -301,7 +308,7 @@ export function Contact() {
         <div className="copyright">
           <small>Copyright ©2026. All rights reserved.</small>
           <a className="pill" href="#home">
-            ↑ Back to top
+            Back to top ↑
           </a>
         </div>
       </footer>

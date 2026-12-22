@@ -183,11 +183,11 @@ export function Hero() {
         <Symbols />
         <div className="intro">
           <h1>
-            <em>Welcome</em>
+            <em>Ideas into experiences.</em>
             <br />
-            I'm <strong>Nicolò</strong> Poletto
+            I’m <strong>Nicolò</strong> Poletto.
           </h1>
-          <p>Omnichannel Communication Specialist &amp; Web Designer</p>
+          <p>Digital Communication &amp; Web Design</p>
         </div>
         <h2 className="next">
           Nicolò Poletto,
@@ -225,18 +225,10 @@ export function Quote() {
     <section className="track" id="manifesto">
       <div className="pin manifesto flex flex-col items-center justify-center">
         <h2>
-          <span>
-            “The <b>future</b> belongs
-          </span>
-          <span>
-            to those who <b>believe</b>
-          </span>
-          <span>
-            in the <b>beauty</b>
-          </span>
-          <span>
-            of their <b>dreams</b>”
-          </span>
+          <span>Good <b>ideas</b> deserve</span>
+          <span>great <b>execution.</b></span>
+          <span>From the first <b>concept</b></span>
+          <span>to the final <b>experience.</b></span>
         </h2>
       </div>
     </section>
