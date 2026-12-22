@@ -24,8 +24,7 @@ function Navigation() {
       // The switch still works when browser storage is restricted.
     }
   }
-  const [copy, setCopy] = useState("Copy"),
-    [open, menu] = useState(false);
+  const [copy, setCopy] = useState("Copy");
   async function save() {
     try {
       await navigator.clipboard.writeText(email);
@@ -47,16 +46,9 @@ function Navigation() {
       >
         <img src="/assets/logo-np.png" alt="" width="1504" height="1186" />
       </button>
-      <button
-        className="pill menu"
-        aria-expanded={open}
-        onClick={() => menu(!open)}
-      >
-        {open ? "Close" : "Menu"}
-      </button>
-      <nav className={"pill " + (open ? "open" : "")}>
+      <nav className="pill">
         {Object.entries(links).map(([k, v]) => (
-          <a key={k} href={v} onClick={() => menu(false)}>
+          <a key={k} href={v}>
             {k}
           </a>
         ))}
@@ -77,7 +69,7 @@ const greetings = [
   ["The hat stays on.", "non-negotiable"],
   ["Ship it.", "then iterate"],
   ["I have opinions on kerning.", ""],
-  ["Figma: 47 tabs open.", "send help"],
+  ["I’m not a developer,", "I’m a vibe coder."],
   ["OK, you can stop 😅", ""],
   ["Fine. Let’s talk →", "click to copy my email"],
   ["Email copied ✓", email],

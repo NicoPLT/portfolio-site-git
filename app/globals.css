@@ -126,9 +126,6 @@ nav.pill {
 nav a:hover {
   color: var(--blue);
 }
-.menu.pill {
-  display: none;
-}
 .mail {
   rotate: 3deg;
   gap: 0.9cqw;
@@ -390,9 +387,6 @@ nav a:hover {
     height: 38px;
     font-size: 12px;
   }
-  .menu.pill {
-    display: flex;
-  }
   .mail {
     padding-left: 8px;
     gap: 6px;
@@ -403,15 +397,6 @@ nav a:hover {
   }
   nav.pill {
     display: none;
-    top: 130%;
-    border-radius: 16px;
-    padding: 18px;
-    gap: 16px;
-    font-size: 16px;
-  }
-  nav.open {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
   }
   .content {
     --u: min(1.95cqw, 1.65cqh);
