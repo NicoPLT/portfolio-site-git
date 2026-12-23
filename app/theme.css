@@ -34,7 +34,6 @@
   }
   .ink img { filter: brightness(1.7) saturate(.5); }
   .hat, .signature img { filter: drop-shadow(0 0 5px #ffffff55); }
-  .cursor { border-color: #a2adff; }
   .hello[data-copied="true"] { color: #111; background: var(--lime); }
   .greeting-note { background: white; color: #111; }
   #skills, #service, .end { background: var(--tint); }

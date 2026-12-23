@@ -215,7 +215,6 @@ export function Hero() {
           </div>
           <Greeting />
         </div>
-        <div className="cursor" />
       </div>
     </section>
   );

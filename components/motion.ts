@@ -186,20 +186,8 @@ export function motion(frame: HTMLElement) {
           duration: 0.65,
           overwrite: "auto",
         });
-        gsap.to(".cursor", {
-          x,
-          y,
-          autoAlpha: Math.abs(dx) < 0.16 && dy > 0 ? 0.75 : 0,
-          duration: 0.19,
-          overwrite: true,
-        });
       };
       frame.addEventListener("pointermove", move);
-      const hide = () => {
-        if (frame.scrollTop > frame.clientHeight * 0.1)
-          gsap.set(".cursor", { opacity: 0 });
-      };
-      frame.addEventListener("scroll", hide);
       const refresh = () => ScrollTrigger.refresh();
       const resize = new ResizeObserver(refresh);
       resize.observe(frame);
@@ -209,7 +197,6 @@ export function motion(frame: HTMLElement) {
           button.removeEventListener("click", seekSkill),
         );
 
-        frame.removeEventListener("scroll", hide);
         frame.removeEventListener("pointermove", move);
         gsap.ticker.remove(tick);
         lenis.destroy();

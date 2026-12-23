@@ -287,16 +287,57 @@ nav a:hover {
     translate: 12px -18px;
   }
 }
-.cursor {
-  position: absolute;
-  border: 3px dotted #2739fd80;
-  border-radius: 100%;
-  width: 84px;
-  height: 84px;
+.football-cursor, .pass-trail {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: 1100;
   pointer-events: none;
-  opacity: 0;
+  visibility: hidden;
+  color: var(--accent, var(--blue));
+}
+.pass-trail, .ball-target {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.pass-trail {
+  width: 100%;
+  height: 100%;
+}
+.football-cursor {
+  width: 24px;
   translate: -50% -50%;
-  filter: blur(0.8px);
+}
+.football-cursor .skill-object {
+  width: 100%;
+  background-position: 100% 100%;
+  filter: drop-shadow(0 2px 2px #10153450);
+}
+.ball-shadow {
+  position: absolute;
+  inset: 90% 4% -10%;
+  background: currentColor;
+  filter: blur(1px);
+  border-radius: 50%;
+  opacity: 0;
+}
+.kick-burst, .ball-target {
+  position: absolute;
+  opacity: 0;
+  width: 80px;
+  inset: -28px;
+}
+.ball-target {
+  filter: drop-shadow(0 1px 1px #fff9);
+  width: 48px;
+  inset: -12px;
+  transform: scale(.5) rotate(-80deg);
+  transition: transform .38s cubic-bezier(.2,1.55,.38,1), opacity .14s;
+}
+.football-cursor.on-link .ball-target {
+  opacity: 1;
+  transform: none;
 }
 #manifesto {
   height: 230cqh;
